@@ -9,6 +9,14 @@
 
 [Открыть проект на GitHub Pages](https://pahanoslav.github.io/mesto-project/)
 
+## Деплой
+
+Сборка автоматически публикуется на GitHub Pages через GitHub Actions
+(`.github/workflows/deploy.yml`) при каждом пуше в ветку `main`. Workflow собирает
+проект (`npm run build`) и публикует содержимое `dist` в репозиторий
+[Pahanoslav/mesto-project](https://github.com/Pahanoslav/mesto-project) (ветка `gh-pages`),
+где включён GitHub Pages.
+
 ## Команды
 
 Установка зависимостей:
