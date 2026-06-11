@@ -7,22 +7,7 @@
 
 ## Демо
 
-[Открыть проект на GitHub Pages](https://<ваш-логин>.github.io/<название-репозитория>/)
-
-## Перед запуском
-
-В файле `src/scripts/components/api.js` задайте свой личный токен и идентификатор когорты,
-которые вы получили на платформе:
-
-```js
-const config = {
-  baseUrl: "https://mesto.nomoreparties.co/v1/<ваш-id-когорты>",
-  headers: {
-    authorization: "<ваш-токен>",
-    "Content-Type": "application/json",
-  },
-};
-```
+[Открыть проект на GitHub Pages](https://pahanoslav.github.io/mesto-project/)
 
 ## Команды
 
